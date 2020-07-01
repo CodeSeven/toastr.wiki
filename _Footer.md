@@ -1,1 +1,0 @@
-[Hello！](http://edu.avtechcn.com/my/course/377/material)
